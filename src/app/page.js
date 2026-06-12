@@ -113,7 +113,7 @@ export default function IVCrushLandingPage() {
                             </p>
                             {/* Change the old button block to this <a> tag structure */}
                         <a 
-                         href="https://buy.stripe.com/cN2eW81Gc5068Q48ww"
+                         href="https://buy.stripe.com/test_aFa9ASgGiaP14aaeDcbfO00"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="block text-center w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-4 rounded-xl shadow-lg shadow-emerald-900/50 transition-all transform group-hover:scale-[1.02]"
