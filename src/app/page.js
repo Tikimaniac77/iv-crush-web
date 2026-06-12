@@ -111,9 +111,15 @@ export default function IVCrushLandingPage() {
                             <p className="text-sm text-gray-400 mb-6 leading-relaxed">
                                 Stop manually calculating edge. Get instant Discord webhooks the second our backend detects a massive discrepancy between Broker IV and True Mathematical IV on high-beta tech stocks.
                             </p>
-                            <button className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-4 rounded-xl shadow-lg shadow-emerald-900/50 transition-all transform group-hover:scale-[1.02]">
-                                Subscribe & Connect Integrations
-                            </button>
+                            {/* Change the old button block to this <a> tag structure */}
+                        <a 
+                         href="https://buy.stripe.com/cN2eW81Gc5068Q48ww"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="block text-center w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-4 rounded-xl shadow-lg shadow-emerald-900/50 transition-all transform group-hover:scale-[1.02]"
+                        >
+                            Subscribe & Connect Integrations
+                        </a>
                         </div>
                     </div>
                 </div>
